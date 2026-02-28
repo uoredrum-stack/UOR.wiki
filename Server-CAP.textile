@@ -23,11 +23,11 @@
 * RegenMana
 
 "Resistance"
-Physical Resistance
-Fire Resistance
-Cold Resistance
-Poison Resistance
-Energy Resistance
+* Physical Resistance
+* Fire Resistance
+* Cold Resistance
+* Poison Resistance
+* Energy Resistance
 
 ___* _*****Luck*****____
 ___* _*****Fame*****____
