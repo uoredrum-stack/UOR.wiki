@@ -1,4 +1,6 @@
-* Damage Increase
+* Damage Increase 
+***
+
 * Hit Chance Increase
 * Defense Chance Increase
 * Swing Speed Increase
