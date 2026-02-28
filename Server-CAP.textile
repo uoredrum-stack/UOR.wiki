@@ -2,13 +2,13 @@
 * Hit Chance Increase
 * Defense Chance Increase
 * Swing Speed Increase
-* Reflect Physical
-Enhance Potions
+* Reflect Physical Damage
+* Enhance Potions
 * Spell Damage Increase
 * Cast Speed
 * Cast Recovery
 * Lower Reagent Cost
-* Lower ManaCost
+* Lower Mana Cost
 
 "Bonus"
 * Strength Bonus
