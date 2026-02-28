@@ -6,9 +6,17 @@
 *** 1 - 15%/45%
 
 * Defense Chance Increase
+*** 1 - 15%/45%
+
 * Swing Speed Increase
+*** 5 - 30%
+
 * Reflect Physical Damage
+*** 1 - 15%
+
 * Enhance Potions
+*** 5 - 25%/50%
+
 * Spell Damage Increase
 * Faster Cast Speed
 * Faster Cast Recovery
