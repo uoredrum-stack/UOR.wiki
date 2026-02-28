@@ -1,7 +1,7 @@
 * Damage Increase
 * Hit Chance Increase
 * Defense Chance Increase
-* Weapon Speed
+* Swing Speed Increase
 * Reflect Physical
 Enhance Potions
 * Spell Damage Increase
@@ -11,7 +11,7 @@ Enhance Potions
 * Lower ManaCost
 
 "Bonus"
-* BonusStr
+* Strength Bonus
 * BonusDex
 * BonusInt
 * Hit Point Increase
@@ -20,7 +20,7 @@ Enhance Potions
 
 "Regen"
 * Hit Point Regeneration
-* RegenStam
+* Stamina Regeneration
 * Mana Regeneration
 
 "Resistance"
