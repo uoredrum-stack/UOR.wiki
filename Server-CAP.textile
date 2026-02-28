@@ -1,13 +1,13 @@
-* WeaponDamage
-* AttackChance
-* DefendChance
-* WeaponSpeed
-* ReflectPhysical
-* SpellDamage
-* CastSpeed
-* CastRecovery
-* LowerRegCost
-* LowerManaCost
+* Weapon Damage
+* Attack Chance
+* Defend Chance
+* Weapon Speed
+* Reflect Physical
+* Spell Damage
+* Cast Speed
+* Cast Recovery
+* Lower RegCost
+* Lower ManaCost
 
 "Bonus"
 * BonusStr
@@ -17,10 +17,10 @@
 * BonusStam
 * BonusMana
 
-___* _*****"Regen"*****____
-___* _*****RegenHits*****____
-___* _*****RegenStam*****____
-___* _*****RegenMana*****____
+"Regen"
+* RegenHits
+* RegenStam
+* RegenMana
 
 ___* _*****PhysicalResistance*****____
 ___* _*****FireResistance*****____
