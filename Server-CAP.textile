@@ -22,11 +22,12 @@
 * RegenStam
 * RegenMana
 
-___* _*****PhysicalResistance*****____
-___* _*****FireResistance*****____
-___* _*****ColdResistance*****____
-___* _*****PoisonResistance*****____
-___* _*****EnergyResistance*****____
+"Resistance"
+Physical Resistance
+Fire Resistance
+Cold Resistance
+Poison Resistance
+Energy Resistance
 
 ___* _*****Luck*****____
 ___* _*****Fame*****____
