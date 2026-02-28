@@ -1,5 +1,5 @@
 * Damage Increase 
-***1 - 25/50%
+*** 1 - 25/50%
 
 
 * Hit Chance Increase
