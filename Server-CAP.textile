@@ -1,14 +1,16 @@
 * Damage Increase
+Durability
 * Hit Chance Increase
 * Defense Chance Increase
 * Swing Speed Increase
 * Reflect Physical Damage
 * Enhance Potions
 * Spell Damage Increase
-* Cast Speed
-* Cast Recovery
+* Faster Cast Speed
+* Faster Cast Recovery
 * Lower Reagent Cost
 * Lower Mana Cost
+Lower Requirements
 
 "Bonus"
 * Strength Bonus
@@ -33,6 +35,11 @@
 * Luck
 * Fame
 * Karma
+Skill Bonus
+Self Repair
 
 * Hit Lower Attack 2 - 50%
 * Hit Lower Defense 2 - 50%
+Hit Cold Area
+Hit Stamina Leech
+Hit Mana Leech
