@@ -1,8 +1,8 @@
-W****eaponDamage****
+WeaponDamage****
 ****AttackChance****
 ****DefendChance****
 ****WeaponSpeed****
-****ReflectPhysical         ****
+****ReflectPhysical****
 ****SpellDamage****
 ****CastSpeed****
 ****CastRecovery****
