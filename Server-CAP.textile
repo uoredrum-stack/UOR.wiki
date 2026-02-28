@@ -4,24 +4,24 @@
 * Weapon Speed
 * Reflect Physical
 Enhance Potions
-* Spell Damage
+* Spell Damage Increase
 * Cast Speed
 * Cast Recovery
-* Lower RegCost
+* Lower Reagent Cost
 * Lower ManaCost
 
 "Bonus"
 * BonusStr
 * BonusDex
 * BonusInt
-* BonusHits
+* Hit Point Increase
 * BonusStam
 * BonusMana
 
 "Regen"
-* RegenHits
+* Hit Point Regeneration
 * RegenStam
-* RegenMana
+* Mana Regeneration
 
 "Resistance"
 * Physical Resistance
