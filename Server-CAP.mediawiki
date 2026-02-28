@@ -1,4 +1,4 @@
-WeaponDamage****
+WeaponDamage
 ****AttackChance****
 ****DefendChance****
 ****WeaponSpeed****
