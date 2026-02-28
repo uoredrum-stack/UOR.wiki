@@ -34,5 +34,5 @@ Enhance Potions
 * Fame
 * Karma
 
-Hit Lower Attack 2 - 50%	
-Hit Lower Defense 2 - 50%
+* Hit Lower Attack 2 - 50%
+* Hit Lower Defense 2 - 50%
