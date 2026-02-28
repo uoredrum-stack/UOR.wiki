@@ -1,6 +1,6 @@
 * Weapon Damage
-* Attack Chance
-* Defend Chance
+* Hit Chance Increase
+* Defense Chance Increase
 * Weapon Speed
 * Reflect Physical
 * Spell Damage
