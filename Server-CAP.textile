@@ -33,6 +33,7 @@
 *** 1 - 15%/50%
 
 * Lower Requirements
+*** 10 - 100%
 
 "Bonus"
 * Strength Bonus
@@ -48,11 +49,11 @@
 * Mana Regeneration
 
 "Resistance"
-* Physical Resistance
-* Fire Resistance
-* Cold Resistance
-* Poison Resistance
-* Energy Resistance
+* Physical Resistance 70
+* Fire Resistance 70
+* Cold Resistance 70
+* Poison Resistance 70
+* Energy Resistance 70
 
 * Luck
 * Fame
