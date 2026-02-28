@@ -1,8 +1,9 @@
-* Weapon Damage
+* Damage Increase
 * Hit Chance Increase
 * Defense Chance Increase
 * Weapon Speed
 * Reflect Physical
+Enhance Potions
 * Spell Damage
 * Cast Speed
 * Cast Recovery
@@ -32,3 +33,6 @@
 * Luck
 * Fame
 * Karma
+
+Hit Lower Attack 2 - 50%	
+Hit Lower Defense 2 - 50%
