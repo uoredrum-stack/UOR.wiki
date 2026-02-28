@@ -1,7 +1,7 @@
 WeaponDamage
 ****AttackChance****
 ****DefendChance****
-****WeaponSpeed****
+****WeaponSpeed**** 5 - 30%
 ****ReflectPhysical****
 ****SpellDamage****
 ****CastSpeed****
@@ -21,6 +21,7 @@ WeaponDamage
 ****RegenHits****
 ****RegenStam****
 ****RegenMana****
+
 ****PhysicalResistance****
 ****FireResistance****
 ****ColdResistance****
