@@ -1,5 +1,4 @@
 * Damage Increase
-Durability
 * Hit Chance Increase
 * Defense Chance Increase
 * Swing Speed Increase
@@ -10,7 +9,7 @@ Durability
 * Faster Cast Recovery
 * Lower Reagent Cost
 * Lower Mana Cost
-Lower Requirements
+* Lower Requirements
 
 "Bonus"
 * Strength Bonus
@@ -35,11 +34,13 @@ Lower Requirements
 * Luck
 * Fame
 * Karma
-Skill Bonus
-Self Repair
+* Skill Bonus
+* Self Repair
+* Durability
 
 * Hit Lower Attack 2 - 50%
 * Hit Lower Defense 2 - 50%
-Hit Cold Area
-Hit Stamina Leech
-Hit Mana Leech
+* Hit Cold Area
+* Hit Stamina Leech
+* Hit Mana Leech
+* Hit Life Leech
