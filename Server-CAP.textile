@@ -12,11 +12,11 @@
 
 "Bonus"
 * Strength Bonus
-* BonusDex
-* BonusInt
+* Dexterity Bonus
+* Intelligence Bonus
 * Hit Point Increase
-* BonusStam
-* BonusMana
+* Stamina Increase
+* Mana Increase
 
 "Regen"
 * Hit Point Regeneration
