@@ -1,13 +1,13 @@
 * WeaponDamage
 * AttackChance
 * DefendChance
-___* _*****WeaponSpeed**** 5 - 30%*____
-___* _*****ReflectPhysical*****____
-___* _*****SpellDamage*****____
-___* _*****CastSpeed*****____
-___* _*****CastRecovery*****____
-___* _*****LowerRegCost*****____
-___* _*****LowerManaCost*****____
+* WeaponSpeed
+* ReflectPhysical
+* SpellDamage
+* CastSpeed
+* CastRecovery
+* LowerRegCost
+* LowerManaCost
 
 ___* _*****"Bonus"*****____
 ___* _*****BonusStr*****____
