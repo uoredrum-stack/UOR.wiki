@@ -29,6 +29,6 @@
 * Poison Resistance
 * Energy Resistance
 
-___* _*****Luck*****____
-___* _*****Fame*****____
-___* _*****Karma*****____
+* Luck
+* Fame
+* Karma
