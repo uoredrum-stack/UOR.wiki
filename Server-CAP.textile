@@ -1,0 +1,33 @@
+* WeaponDamage
+* AttackChance
+* DefendChance
+___* _*****WeaponSpeed**** 5 - 30%*____
+___* _*****ReflectPhysical*****____
+___* _*****SpellDamage*****____
+___* _*****CastSpeed*****____
+___* _*****CastRecovery*****____
+___* _*****LowerRegCost*****____
+___* _*****LowerManaCost*****____
+
+___* _*****"Bonus"*****____
+___* _*****BonusStr*****____
+___* _*****BonusDex*****____
+___* _*****BonusInt*****____
+___* _*****BonusHits*****____
+___* _*****BonusStam*****____
+___* _*****BonusMana*****____
+
+___* _*****"Regen"*****____
+___* _*****RegenHits*****____
+___* _*****RegenStam*****____
+___* _*****RegenMana*****____
+
+___* _*****PhysicalResistance*****____
+___* _*****FireResistance*****____
+___* _*****ColdResistance*****____
+___* _*****PoisonResistance*****____
+___* _*****EnergyResistance*****____
+
+___* _*****Luck*****____
+___* _*****Fame*****____
+___* _*****Karma*****____
