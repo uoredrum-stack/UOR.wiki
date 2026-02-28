@@ -9,13 +9,13 @@
 * LowerRegCost
 * LowerManaCost
 
-___* _*****"Bonus"*****____
-___* _*****BonusStr*****____
-___* _*****BonusDex*****____
-___* _*****BonusInt*****____
-___* _*****BonusHits*****____
-___* _*****BonusStam*****____
-___* _*****BonusMana*****____
+"Bonus"
+* BonusStr
+* BonusDex
+* BonusInt
+* BonusHits
+* BonusStam
+* BonusMana
 
 ___* _*****"Regen"*****____
 ___* _*****RegenHits*****____
