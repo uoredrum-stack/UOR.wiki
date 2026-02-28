@@ -18,10 +18,20 @@
 *** 5 - 25%/50%
 
 * Spell Damage Increase
+*** 1 - 12%
+
 * Faster Cast Speed
+*** 1
+
 * Faster Cast Recovery
+*** 4
+
 * Lower Reagent Cost
+*** 1 - 20%/100%
+
 * Lower Mana Cost
+*** 1 - 15%/50%
+
 * Lower Requirements
 
 "Bonus"
